@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.image {
+    margin-left: 60px;
+
+}
+
+/* Background */
+.container {
+    background-image: url("https://thumbs.dreamstime.com/b/assortment-indian-cusine-collage-traditional-foods-arranged-as-cuisine-214330280.jpg");
+    height: 100vh;
+    align-items: center;
+}
+
+/* Login Card */
+.login-card {
+    background-color: #fff;
+    padding: 35px;
+    width: 350px;
+    border-radius: 15px;
+    text-align: center;
+
+}
+
+.login-card1 {
+    font-weight: bold;
+    font-family: "Monoton";
+    color: lightblue;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 20px;
+    font-style: italic;
+    font-size: 17px;
+}
+
+/* Input Fields */
+.labels {
+    display: block;
+    text-align: left;
+    margin: 10px 0 5px;
+    font-size: 14px;
+    color: #444;
+}
+
+/* Password Eye Icon */
+.password-container {
+    position: relative;
+}
+
+
+/* Remember Me */
+.remember-forgot {
+    align-items: center;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+
+/* Login Button */
+.login-btn {
+    width: 100%;
+    background-color: #66a6ff;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+
+}
+
+
+
+/* Divider */
+.divider {
+    margin: 15px 0;
+    font-size: 14px;
+    color: #888;
+
+}
+
+/* Google Button */
+.google-btn {
+
+    text-decoration: none;
+    color: #fff;
+    background-color: #db4437;
+    padding: 10px;
+    width: 100%;
+    border-radius: 8px;
+
+}
+
+.hi {
+    background-color: #1a2a3a;
+    color: red;
+    height: 100vh;
+    background-size: cover;
+}
+
+.h1 {
+    text-align: center;
+    font-family: Caveat;
+    padding-top: 20px;
+    font-weight: bold;
+}
+
+.ok {
+    padding: 50px;
+    background: linear-gradient(to right, rgb(116, 235, 213), rgb(172, 182, 229));
+
+
+}
+
+.image1 {
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+
+}
+
+.go {
+    height: 50px;
+    width: 100px;
+    margin: 10px;
+    border-radius: 10px;
+
+}
+
+.image2 {
+    height: 200px;
+    width: 200px;
+    border-radius: 10px;
+
+}
+
+.ok2 {
+    margin-top: 50px;
+}
+
+.go2 {
+    height: 50px;
+    width: 100px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.menu {
+    background-image: url("https://i.postimg.cc/FH6zsV04/Screenshot-20251111-214605-Chrome-1.jpg");
+    color: white;
+    background-size: cover;
+    height: 800px;
+}
+
+.menu1 {
+    background-image: url("https://i.postimg.cc/YqKY3kP1/1762878882140.png");
+    color: white;
+    background-size: cover;
+    height: 800px;
+}
+
+.jj {
+    color: white;
+}
+
+.nav-bar {
+
+    padding: 8px;
+}
+
+.nav-item {
+    font-family: "Roboto";
+    font-size: 14px;
+    color: #334155;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+
+.backgroundgradient {
+    background: linear-gradient(to right, rgb(217, 167, 199), rgb(255, 252, 220));
+}
+
+.diwali-bottom-section {
+    text-align: center;
+    padding: 15px;
+}
+
+.diwali-card-item {
+    text-align: center;
+    background-color: white;
+    width: 140px;
+    border-radius: 9px;
+    padding: 16px;
+    margin: 15px;
+}
+
+.diwali-card-image {
+    height: 64px;
+    width: 75px;
+}
+
+.diwali-card-name {
+    color: #616e7c;
+    font-family: "Roboto";
+    font-size: 12px;
+    font-weight: normal;
+    margin: 5px;
+}
+
+.diwali-card-price {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.contact {
+    padding: 20px;
+}
+
+.contacthead {
+    font-family: "Lobster";
+}
+
+.About {
+    padding: 20px;
+    background-color: #ece9e6;
+    height: 900px;
+}
+
+.back {
+    padding: 15px;
+}
+
+.cute {
+    color: #e8b8a7;
+    font-size: 11px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: "Comic Sans MS";
+}
+
+.VEG {
+    height: 17px;
+    margin: 15px;
+}
+
+.lists {
+    color: black;
+    margin-left: 210px;
+    margin-top: 40px;
+    font-weight: bold;
+}
+
+.sai {
+    padding-top: 70px;
+    color: black;
+    font-family: "Caveat";
+}
+
+.shasha {
+    padding: 5px;
+}
+
+.email {
+    text-decoration: underline;
+    font-weight: 500;
+    font-size: 20px;
+    font-style: italic;
+    font-family: "Roboto";
+
+}
